@@ -1,0 +1,3 @@
+Contact: mailto:info@shakilahmed.tech
+Preferred-Languages: en, bn
+Canonical: https://shakilahmed.tech/.well-known/security.txt
